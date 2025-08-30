@@ -1,0 +1,177 @@
+.doctor_slider_section {
+  padding: 90px 20px;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  margin: 2px 0;
+
+  .doctor_slider_heading {
+     font-size: clamp(2rem, 3vw, 2rem);
+      font-family: Arial, sans-serif;
+      border-bottom: 2px solid #ffffff;
+      width: max-content;
+      padding: 10px 40px;
+      margin: 0 auto 50px;
+      text-align: center;
+      color: #ffffff;
+      text-transform: uppercase;
+  }
+
+  .doctor_slider_wrapper {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    z-index: 1;
+  }
+
+  .doctor_slider {
+    .doctor_card {
+      position: relative;
+      max-width: 300px;
+      height: 360px;
+      margin: 10px auto;
+      background-size: cover;       // id=11 fon
+      background-position: center;
+      background-repeat: no-repeat;
+      // HEXAGON shakl
+      clip-path: polygon(50% 0%, 100% 20%, 100% 82%, 50% 100%, 0 82%, 0 18%);
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.18);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+
+      // ichki yumshoq oq qatlam — matn o‘qilishi uchun (ixtiyoriy)
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        clip-path: inherit;
+        background: rgba(255, 255, 255, 0.82);
+        z-index: 1;
+      }
+
+      // &:hover {
+      //   transform: translateY(-8px);
+      //   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.26);
+      // }
+
+      .doctor_img {
+        position: relative;
+        width: 170px;
+        height: 280px;
+        margin: 0 auto;
+        z-index: 2; // overlay ustida
+        pointer-events: none;
+      }
+
+      .doctor_info {
+        margin-top: 10px;
+        position: relative;
+        z-index: 2;
+        width: 100%;
+        text-align: center;
+
+        .doctor_name {
+          font-size: 18px;
+          font-weight: 800;
+          color: #0f172a;
+          letter-spacing: 0.5px;
+          margin: 0 0 6px;
+          text-transform: uppercase;
+        }
+
+        .doctor_title {
+          font-size: 14px;
+          color: #334155;
+          margin: 0;
+          text-transform: uppercase;
+          letter-spacing: 0.4px;
+        }
+      }
+    }
+  }
+
+  .custom-arrow {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 30px;
+    height: 30px;
+
+    .custom_arrow_img,
+    .custom_arrow_img_two {
+      margin-top: 20px;
+      width: 50px;
+      height: 50px;
+    }
+    .custom_arrow_img_two {
+      transform: rotate(180deg);
+      margin-left: -50px;
+    }
+  }
+
+  .prev-arrow { left: -30px; }
+  .next-arrow { right: -30px; }
+
+  .all_doctors_btn_wrapper {
+    margin-top: 40px;
+    position: relative;
+    z-index: 1;
+
+    .all_doctors_btn {
+      padding: 15px 67px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+      border: 3px solid #ffffff;
+      background-color: transparent;
+      border-radius: 30px;
+      transition: 0.3s ease;
+      text-decoration: none;
+
+      &:hover {
+        background-color: #ffffff;
+        color: #007bff;
+      }
+    }
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .doctor_slider_section {
+    padding: 40px 10px;
+    .doctor_slider_heading { font-size: 22px; }
+  }
+}
+
+@media (max-width: 1024px) {
+  .doctor_slider_section .doctor_slider .doctor_card {
+    width: 280px; height: 400px;
+    .doctor_img { top: 17%; width: 58%; }
+    .doctor_info { padding-top: 210px; }
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-arrow { display: none; }
+
+  .doctor_slider_section {
+    padding: 40px 10px;
+    .doctor_slider_heading { font-size: 20px; }
+    .doctor_slider .doctor_card {
+      width: 300px; height: 420px;
+      .doctor_img { top: 18%; width: 60%; }
+      .doctor_info { padding-top: 220px; }
+    }
+    .all_doctors_btn_wrapper .all_doctors_btn {
+      width: 100%; padding: 12px; font-size: 15px;
+    }
+  }
+}

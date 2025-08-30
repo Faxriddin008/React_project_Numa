@@ -1,0 +1,67 @@
+// src/components/Navbar.scss
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+
+  .navbar_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .logo_container{
+      display: flex;
+      align-items: center;
+
+      .navbar_logo {
+        font-size: 2;
+        color: #000;
+        width: 28px;
+        height: 30px;
+        
+  
+        &:hover {
+          text-decoration: underline;
+        }
+
+      }
+      .nav_logo_link {
+          color: #2b3d5b; // text-gray-700
+          text-decoration: none;
+          transition: color 0.3s ease;
+          font-size: 20px;
+          font-weight: 700;
+          margin-left: 10px;
+          &:hover {
+          color: #2563eb; // text-blue-600
+        }
+      }
+    }
+
+    .navbar_links {
+      display: flex;
+      gap: 16px;
+      font-weight: 500;
+      
+      .navbar_link {
+        color: #374151; // text-gray-700
+        text-decoration: none;
+        transition: 0.3s ;
+
+        &:hover {
+          color: #2563eb; // text-blue-600
+          
+        }
+      }
+    }
+  }
+}
+
+

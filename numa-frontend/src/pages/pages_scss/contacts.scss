@@ -1,0 +1,345 @@
+.contact_section {
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  height: max-content;
+  background-size: cover;
+  background-position: center;
+  
+  .contact_container {
+    height: max-content;
+    margin: 0 auto;
+    background: none;
+    padding: 2rem;
+
+    .contact_title {
+      font-size: 30px;
+      color: #ffffff;
+      text-align: center;
+      border-bottom: 1px solid #ffffff;
+      margin: 0 auto;
+      padding: 10px 60px;
+      width: max-content;
+      text-transform: uppercase;
+    }
+    .contact_cont_list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(1, 1fr);
+      padding: 0 20px;
+      grid-gap: 20px;
+      padding-top: 60px;
+      width: 900px;
+      margin: 0 auto;
+
+      .contact_cards {
+        width: 130px;
+        height: 155px;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s;
+        text-decoration: none;
+        color: #000000;
+        font-size: 18px;
+        font-weight: 500;
+        text-transform: uppercase;
+        background: none;
+        cursor: pointer;
+        margin: 0 auto;
+
+        &:hover {
+          transform: translateY(-5px);
+        }
+        .contact_card_title {
+          width: max-content;
+          padding: 0;
+          margin: 0;
+        }
+
+        .contact_list {
+          text-decoration: none;
+          color: #ffffff;
+          font-weight: 500;
+          font-size: 20px;
+        }
+      }
+    }
+  }
+  .contact_form {
+    max-width: 800px;
+    margin: 30px auto 40px;
+    background: none;
+    border-radius: 16px;
+    padding: 2rem;
+    // background:  linear-gradient(rgba(0, 0, 0, 0.2));
+
+    .contact_form_title {
+      font-size: 28px;
+      color: #ffffff;
+      margin: 0 auto 60px;
+      text-align: center;
+      text-transform: uppercase;
+      border-bottom: solid 1px #ffffff;
+      width: max-content;
+      padding: 10px 50px;
+    }
+
+    .cont_form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+
+      .cont_form_input {
+        padding: 0.75rem 1rem;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 1rem;
+
+        &:focus {
+          outline: none;
+          border-color: #67aff1;
+          box-shadow: 0 0 0 2px #67aff1;
+        }
+      }
+
+      .contact_button {
+        background: none;
+        color: #fff;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        border: none;
+        border-radius: 999px;
+        cursor: pointer;
+        width: 300px;
+        margin: 0 auto;
+        border: 3px solid #ffffff;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #ffffff;
+        color:#2d6df7;
+
+        }
+      }
+    }
+  }
+}
+
+/* 📌 Contact section responsive */
+
+/* ✅ Tablet va kichikroq ekranlar (max-width: 1035px) */
+@media (max-width: 1035px) {
+  .contact_container {
+    width: 728px;
+    padding: 0;
+    margin: 0;
+    max-width: 300px;
+
+    .contact_title {
+      font-size: 26px;
+      padding: 10px 40px;
+      margin: 0 auto;
+    }
+
+    .contact_cont_list {
+      width: 100%;
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 15px 0;
+      padding: 40px 0 0;
+      max-width: 550px;
+
+      .contact_cards {
+        width: 100%;
+        max-width: 220px;
+        font-size: 16px;
+        height: auto;
+        padding: 15px;
+        margin: 0 auto;
+      }
+    }
+  }
+
+  .contact_section {
+    .contact_container {
+      max-width: 100%;
+      height:100%;
+      padding: 1.5rem;
+    }
+
+    .contact_form {
+      max-width: 100%;
+      padding: 1.5rem 0 0;
+
+      .contact_form_title {
+        font-size: 24px;
+        padding: 8px 40px;
+      }
+      .cont_form {
+        max-width: 660px;
+        margin: 0 auto;
+        .contact_button {
+          padding: 0.75rem 1.5rem;
+          font-size: 1rem;
+          width: 300px;
+        }
+      }
+    }
+  }
+}
+
+/* ✅ Planshet (max-width: 768px) */
+@media (max-width: 768px) {
+  .contact_container {
+    width: 560px;
+    padding: 50px 0 0;
+    margin: 0;
+    max-width: 300px;
+
+    .contact_title {
+      font-size: clamp(1.2rem, 3vw, 1.5rem);
+      padding: 35px 30px 10px;
+    }
+
+    .contact_cont_list {
+      grid-template-columns: 1fr;
+      padding-top: 30px;
+      grid-gap: 20px;
+
+      .contact_cards {
+        font-size: clamp(0.9rem, 3.5vw, 1rem);
+      }
+    }
+  }
+
+  .contact_section {
+    .contact_form {
+      max-width: 570px;
+      margin: 0 auto 20px;
+      padding: 10px 20px;
+      .contact_form_title {
+        font-size: clamp(1.1rem, 3vw, 1.4rem);
+        padding: 8px 30px;
+      }
+      .cont_form {
+        max-width: 450px;
+        margin: 0 auto;
+        gap: 1rem;
+
+        .cont_form_input {
+          font-size: 0.85rem;
+          padding: 0.6rem 0.9rem;
+        }
+
+        .contact_button {
+          width: 200px;
+          font-size: 0.85rem;
+          padding: 0.65rem 1.25rem;
+        }
+      }
+    }
+  }
+}
+
+/* ✅ Kichik telefonlar (max-width: 600px) */
+@media (max-width: 600px) {
+  .contact_container {
+    width: 430px;
+    margin: 0;
+    padding: 20px 15px;
+
+    .contact_title {
+      font-size: clamp(1.1rem, 3vw, 1.3rem);
+      padding: 25px 20px 8px;
+    }
+
+    .contact_cont_list {
+      grid-gap: 15px;
+      padding: 20px 0;
+
+      .contact_cards {
+        font-size: clamp(0.85rem, 2.8vw, 1rem);
+        padding: 12px 5px;
+      }
+    }
+  }
+
+  .contact_section {
+    .contact_form {
+      padding: 1.2rem;
+
+      .contact_form_title {
+        font-size: clamp(1rem, 3vw, 1.25rem);
+        padding: 6px 20px;
+      }
+
+      .cont_form {
+        max-width: 400px;
+        margin: 0 auto;
+        gap: 0.9rem;
+
+        .cont_form_input {
+          font-size: 0.8rem;
+          padding: 0.55rem 0.8rem;
+        }
+
+        .contact_button {
+          width: 170px;
+          font-size: 0.8rem;
+          padding: 0.6rem 1rem;
+        }
+      }
+    }
+  }
+}
+
+/* ✅ Juda kichik telefonlar (max-width: 480px) */
+@media (max-width: 480px) {
+  .contact_container {
+    width: 330px;
+    padding: 15px 10px;
+
+    .contact_title {
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      padding: 20px 15px 8px;
+    }
+
+    .contact_cont_list {
+      grid-gap: 12px;
+
+      .contact_cards {
+        font-size: clamp(0.8rem, 2vw, 0.95rem);
+        padding: 10px 0;
+      }
+    }
+  }
+
+  .contact_section {
+    .contact_form {
+      max-width: 470px;
+      padding: 1rem;
+
+      .contact_form_title {
+        font-size: clamp(0.95rem, 2vw, 1.1rem);
+        padding: 5px 15px;
+      }
+
+      .cont_form {
+        max-width: 270px;
+        gap: 0.75rem;
+
+        .cont_form_input {
+          font-size: 0.7rem;
+          padding: 0.5rem 0.75rem;
+        }
+
+        .contact_button {
+          width: 155px;
+          font-size: 0.7rem;
+          padding: 0.55rem 0.9rem;
+        }
+      }
+    }
+  }
+}

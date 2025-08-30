@@ -1,0 +1,283 @@
+.site_footer {
+  flex-grow: 1;
+  background: #0e1a2b;
+  color: #fff;
+  padding: 40px 0px 20px;
+  font-family: "Arial", sans-serif;
+  width: 100%;
+  
+  /* ====== Asosiy container ====== */
+  .footer_container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* ====== Logo qismi ====== */
+  .footer_logo_section {
+    flex: 1 1 250px;
+
+    .footer_logo {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .footer_desc {
+      font-size: 14px;
+      color: #c3c3c3;
+      line-height: 1.5;
+    }
+  }
+
+  /* ====== Link, Contact, Social ====== */
+  .footer_cont,
+  .footer_contact,
+  .footer_social {
+    flex: 1 1 200px;
+
+    .footer_cont_title {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .footer_ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      .footer_link {
+        display: inline-block;
+        margin-bottom: 8px;
+        font-size: 14px;
+        color: #c3c3c3;
+        text-decoration: none;
+        transition: 0.3s;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+
+    .footer_contact_text,
+    .social_link {
+      font-size: 14px;
+      color: #c3c3c3;
+      text-decoration: none;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+
+    .social_icons {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+
+      .social_link {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      i {
+        margin-right: 4px;
+      }
+    }
+  }
+
+  /* ====== Pastki qism ====== */
+  .footer_bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #2c3e50;
+    font-size: 15px;
+    color: #aaa;
+    margin-top: 30px;
+  }
+
+  /* ================= RESPONSIVE ================= */
+
+  /* 📱 Tablet */
+  @media (max-width: 992px) {
+    .site_footer {
+      width: 100%; /* ✅ */
+      max-width: 100%;
+    }
+    .footer_container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 25px;
+    }
+
+    .footer_logo_section {
+      max-height: 100px;
+
+      .footer_logo {
+        font-size: 22px;
+      }
+      .footer_desc {
+        font-size: 15px;
+      }
+    }
+
+    .footer_cont,
+    .footer_contact,
+    .footer_social {
+      max-height: 100px;
+      .footer_cont_title {
+        font-size: 20px;
+      }
+
+      .footer_ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        .footer_link {
+          margin: 6px 10px;
+          font-size: 14px;
+        }
+      }
+
+      .footer_contact_text {
+        display: inline-block;
+        margin: 6px 10px;
+        font-size: 13px;
+      }
+    }
+    .footer_foo {
+      display: flex;
+      align-items: center;
+    }
+    .footer_social {
+      .social_icons {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        .social_link {
+          margin: 5px 8px;
+          font-size: 15px;
+        }
+      }
+    }
+
+    .footer_bottom {
+      font-size: 13px;
+    }
+  }
+
+  /* 📱 Telefon */
+  @media (max-width: 576px) {
+    .site_footer {
+      width: 100%; /* ✅ */
+      max-width: 100%;
+    }
+    .footer_logo_section {
+      max-height: 80px;
+
+      .footer_logo {
+        font-size: 16px;
+      }
+      .footer_desc {
+        font-size: 10px;
+      }
+    }
+
+    .footer_cont,
+    .footer_contact,
+    .footer_social {
+      max-height: 80px;
+      .footer_cont_title {
+        font-size: 14px;
+      }
+
+      .footer_ul {
+        .footer_link {
+          font-size: 10px;
+          margin: 4px 6px;
+        }
+      }
+
+      .footer_contact_text {
+        font-size: 11px;
+        .footer_contact_link {
+          font-size: 10px;
+        }
+      }
+    }
+
+    .footer_social {
+      .social_icons {
+        gap: 4px;
+
+        .social_link {
+          font-size: 10px;
+        }
+      }
+    }
+
+    .footer_bottom {
+      font-size: 11px;
+    }
+  }
+
+  /* 📱 Telefon kichik */
+  @media (max-width: 473px) {
+    .site_footer {
+      width: 100%; /* ✅ */
+      max-width: 100%; /* ✅ */
+    }
+
+    .footer_logo_section {
+      .footer_logo {
+        font-size: 16px;
+      }
+      .footer_desc {
+        font-size: 11px;
+      }
+    }
+
+    .footer_cont,
+    .footer_contact,
+    .footer_social {
+      .footer_cont_title {
+        font-size: 14px;
+      }
+
+      .footer_ul {
+        .footer_link {
+          font-size: 12px;
+          margin: 4px 6px;
+        }
+      }
+
+      .footer_contact_text {
+        font-size: 10px;
+      }
+    }
+
+    .footer_social {
+      .social_icons {
+        gap: 4px;
+        margin: 0 a;
+        .social_link {
+          font-size: 11px;
+        }
+      }
+    }
+
+    .footer_bottom {
+      font-size: 11px;
+    }
+  }
+}

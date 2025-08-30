@@ -1,0 +1,251 @@
+/* src/pages/pages_scss/checkup.scss */
+
+.check_section {
+  padding: 10px 20px;
+  background-color: #ffffff;
+
+  .check_container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .check_cont {
+      text-align: center;
+
+      /* Sarlavha */
+      .check_title {
+        color: #ffffff;
+        font-size: clamp(2.5rem, 4vw, 2rem);
+      font-family: Arial, sans-serif;
+      border-bottom: 2px solid #ffffff;
+      width: max-content;
+      padding: 10px 40px;
+      margin: 70px auto 30px;
+      text-align: center;
+      color: #ffffff;
+      text-transform: uppercase;
+      }
+
+      /* Matn */
+      .chekc_text {
+        font-size: 18px;
+        color: #ffffff;
+        max-width: 750px;
+        margin: 0 auto 70px;
+        line-height: 1.6;
+      }
+
+      /* Cardlar listi */
+      .check_list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin-bottom: 40px;
+
+        .check_card {
+          background-size: cover;
+          width: 200px;
+          height: 230px;
+          background: none;
+          padding: 20px;
+          transition: all 0.3s ease-in-out;
+          text-align: center;
+          cursor: pointer;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+
+          &:hover {
+            transform: translateY(-5px);
+          }
+
+          .check_foto {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin-bottom: 15px;
+          }
+
+          .check_card_title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #444;
+          }
+        }
+      }
+
+      /* Tugma */
+      .check_div {
+        margin: 50px 0 ;
+
+        .check_button_link {
+          display: inline-block;
+          padding: 12px 30px;
+          background-color: none;
+          color: #ffffff;
+          font-size: 1.1rem;
+          font-weight: 600;
+          border-radius: 20px;
+          text-decoration: none;
+          border: solid 3px #ffffff;
+          transition: 0.3s;
+
+          &:hover {
+            background-color: #ffffff;
+            color: #3473fa;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 🔽 Responsiveness */
+
+/* 📱 Planshet (1024px gacha) */
+@media (max-width: 1200px) {
+  .check_section {
+    .check_container {
+      .check_cont {
+        .check_title {
+          font-size: 2.2rem;
+        }
+
+        .chekc_text {
+          font-size: 16px;
+        }
+
+        .check_list {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 18px;
+          margin: 0 auto;
+          padding: 0 120px;
+
+        }
+
+        .check_card {
+          max-width: 300px;
+          .check_card_title {
+            font-size: 1.1rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 📱 Kichik planshet (768px gacha) */
+@media (max-width: 890px) {
+  .check_section {
+    padding: 50px 15px;
+
+    .check_container {
+      .check_cont {
+        .check_title {
+          font-size: 2rem;
+        }
+
+        .chekc_text {
+          font-size: 15px;
+          margin-bottom: 30px;
+        }
+
+        .check_list {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 16px;
+          padding: 0 100px;
+        }
+
+        .check_card {
+          padding: 18px;
+          max-width: 250px;
+          .check_foto {
+            width: 75px;
+            height: 75px;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 📱 Mobil (600px gacha) */
+@media (max-width: 640px) {
+  .check_section {
+    padding: 40px 15px;
+
+    .check_container {
+      .check_cont {
+        .check_title {
+          font-size: 1.8rem;
+        }
+
+        .chekc_text {
+          font-size: 14px;
+        }
+
+        .check_list {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+
+        .check_card {
+          padding: 15px;
+          margin-left: 37px;
+          .check_foto {
+            width: 70px;
+            height: 70px;
+          }
+          .check_card_title {
+            font-size: 1rem;
+          }
+        }
+
+        .check_div {
+          .check_button_link {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 📱 Juda kichik mobil (480px gacha) */
+@media (max-width: 480px) {
+  .check_section {
+    padding: 30px 12px;
+
+    .check_container {
+      .check_cont {
+        .check_title {
+          font-size: 1.6rem;
+        }
+
+        .chekc_text {
+          font-size: 13px;
+        }
+
+        .check_card {
+        
+          padding: 12px;
+          .check_foto {
+            width: 65px;
+            height: 65px;
+          }
+          .check_card_title {
+            font-size: 0.95rem;
+          }
+        }
+
+        .check_div {
+          .check_button_link {
+            padding: 8px 16px;
+            font-size: 0.85rem;
+          }
+        }
+      }
+    }
+  }
+}

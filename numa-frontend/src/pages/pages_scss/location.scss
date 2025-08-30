@@ -1,0 +1,117 @@
+.about_cont_location {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+
+  .location_title {
+    margin: 20px auto;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: center;
+    border-bottom: solid 2px #ffffff;
+    padding: 10px 25px;
+    width: max-content;
+    text-transform: uppercase;
+    background: none;
+    position: relative;
+    margin: 30px 0 50px 0;
+    z-index: 2; /* kartadan ustida chiqadi */
+  }
+
+  .about_location {
+    border-radius: 0;
+    width: 100%;
+    height: 100vh; /* to‘liq ekran balandligi */
+    margin: 0;
+  }
+}
+
+.location_iframe {
+  width: 100%;
+  height: 100vh; /* to‘liq ekranni qoplaydi */
+  border: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+/* 📱 Responsive */
+
+/* ✅ Tablet (max-width: 1035px) */
+@media (max-width: 1035px) {
+  .about_cont_location {
+    .location_title {
+      font-size: 26px;
+      padding: 8px 20px;
+    }
+
+    .about_location {
+      height: 90vh; /* ekranni deyarli to‘liq qoplaydi */
+    }
+  }
+
+  .location_iframe {
+    height: 90vh;
+  }
+}
+
+/* ✅ Planshet (max-width: 768px) */
+@media (max-width: 768px) {
+  .about_cont_location {
+    .location_title {
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      margin: 15px auto;
+      padding: 6px 15px;
+    }
+
+    .about_location {
+      height: 80vh; /* biroz kichraytirildi */
+    }
+  }
+
+  .location_iframe {
+    height: 80vh;
+  }
+}
+
+/* ✅ Telefon (max-width: 600px) */
+@media (max-width: 600px) {
+  .about_cont_location {
+    .location_title {
+      font-size: clamp(1rem, 2.8vw, 1.2rem);
+      margin: 12px auto;
+      padding: 5px 12px;
+    }
+
+    .about_location {
+      height: 70vh; /* telefonlarda biroz pastroq */
+    }
+  }
+
+  .location_iframe {
+    height: 70vh;
+  }
+}
+
+/* ✅ Juda kichik telefonlar (max-width: 480px) */
+@media (max-width: 480px) {
+  .about_cont_location {
+    .location_title {
+      font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+      margin: 10px auto;
+      padding: 4px 10px;
+    }
+
+    .about_location {
+      height: 60vh; /* juda kichik ekranda pastroq */
+    }
+  }
+
+  .location_iframe {
+    height: 60vh;
+  }
+}

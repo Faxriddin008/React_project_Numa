@@ -1,0 +1,232 @@
+.example_container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0px auto 0;
+  padding: 2rem 0;
+
+  /* 🔹 Shifokorlar */
+  .doctor_section {
+    margin-bottom: 3rem;
+    max-width: 1160px;
+    margin: 10px auto 0;
+
+    .doctor_title {
+      font-size: clamp(2.5rem, 3vw, 2rem);
+      font-family: Arial, sans-serif;
+      border-bottom: 2px solid #ffffff;
+      width: max-content;
+      padding: 10px 40px;
+      margin: 50px auto 50px;
+      text-align: center;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .doctor_inner {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 20px;
+
+      .doctor_card {
+        padding: 25px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        transition: 0.3s;
+        background: none;
+        width: 325px;
+        height: 365px;
+
+        .card_img {
+          width: 100%;
+          height: 250px;
+          max-width: clamp(120px, 15vw, 190px);
+          border-radius: 10px;
+          object-fit: cover;
+        }
+
+        .card_title {
+          font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+          font-family: Arial, sans-serif;
+          margin: 15px 0 8px 0;
+          text-transform: uppercase;
+          color: #222;
+        }
+
+        .card_text {
+          font-size: clamp(0.8rem, 2vw, 1rem);
+          margin: 0;
+          color: #444;
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+
+  /* 🔹 Xizmatlar */
+  .services_container {
+    margin-bottom: 3rem;
+    max-width: 1150px;
+    margin: 80px auto ;
+
+    .secvice_title {
+      font-size: clamp(2rem, 3vw, 1.8rem);
+      font-family: Arial, sans-serif;
+      border-bottom: 2px solid #ffffff;
+      width: max-content;
+      margin: 50px auto 50px auto;
+      padding: 10px 40px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .service_list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+      padding: 0;
+
+      .service_card {
+        flex: 1 1 200px;
+        width: 270px;
+        height: 270px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-radius: 10px;
+        padding: 20px 14px;
+        background: none;
+
+        .service_uzi_img {
+          width: clamp(20px, 8vw, 54px);
+          height: clamp(20px, 8vw, 54px);
+          margin-bottom: 10px;
+        }
+
+        .secvice_card_title {
+          font-size: clamp(0.7rem, 2.0vw, 1rem);
+          text-transform: uppercase;
+          font-weight: 600;
+          margin-bottom: 6px;
+        }
+
+        .service_text {
+          font-size: clamp(0.65rem, 2vw, 0.85rem);
+          color: #000;
+          line-height: 1.4;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1022px) {
+  .example_container {
+    padding: 1rem;
+
+    .doctor_section {
+      .doctor_inner {
+        gap: 15px;
+        .doctor_card {
+          width: 260px;
+          margin: 0 auto;
+        }
+      }
+    }
+
+    .services_container {
+      .service_list {
+        gap: 1rem;
+        .service_card {
+          max-width: 210px;
+        }
+      }
+    }
+  }
+}
+
+/* 🔽 Responsiveness */
+@media (max-width: 772px) {
+  .example_container {
+    padding: 2rem;
+
+    .doctor_section {
+      .doctor_inner {
+        gap: 15px;
+      }
+    }
+
+    .services_container {
+      .service_list {
+        gap: 1rem;
+        .service_card {
+          max-width: 180px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .example_container {
+    padding: 35px 0;
+    .doctor_section {
+      .doctor_title {
+        font-size: 1.2rem;
+        padding: 8px 20px;
+      }
+
+      .doctor_inner {
+        .doctor_card {
+          padding: 18px 10px;
+          max-width: 210px;
+          margin: 0 auto;
+
+          .card_img {
+            max-width: 160px;
+          }
+
+          .card_title {
+            font-size: 1rem;
+          }
+
+          .card_text {
+            font-size: 0.85rem;
+          }
+        }
+      }
+    }
+
+    .services_container {
+      .secvice_title {
+        font-size: 1.1rem;
+        padding: 8px 20px;
+      }
+
+      .service_list {
+        .service_card {
+          padding: 15px 10px;
+
+          .service_uzi_img {
+            width: 48px;
+            height: 48px;
+          }
+
+          .secvice_card_title {
+            font-size: 1rem;
+          }
+
+          .service_text {
+            font-size: 0.8rem;
+          }
+        }
+      }
+    }
+  }
+}
